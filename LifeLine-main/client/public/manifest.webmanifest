@@ -1,0 +1,22 @@
+{
+  "name": "LifeLine",
+  "short_name": "LifeLine",
+  "description": "LifeLine helps people in Pakistan find blood donors and coordinate blood requests.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#a11731",
+  "background_color": "#faf7f7",
+  "icons": [
+    {
+      "src": "icons/lifeline-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/lifeline-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
